@@ -1,0 +1,15 @@
+{
+  "name": "web-socket-delltha-tani",
+  "version": "1.0.0",
+  "description": "WebSocket server real-time untuk Toko Delltha Tani (3-Tier Architecture Pattern)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "ws": "^8.18.3"
+  }
+}

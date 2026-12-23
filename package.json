@@ -1,0 +1,23 @@
+{
+  "name": "web-socket-kelompok1",
+  "version": "1.0.0",
+  "description": "Realtime WebSocket Server (Node.js) untuk aplikasi MyGudang - Toko Delltha Tani (3-Tier Architecture)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "websocket",
+    "realtime",
+    "3-tier",
+    "mygudang",
+    "java-swing",
+    "php"
+  ],
+  "author": "Da'i Tri Wibowo & Kelompok 1",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "ws": "^8.18.3"
+  }
+}
